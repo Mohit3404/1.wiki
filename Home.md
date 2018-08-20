@@ -1,4 +1,5 @@
 def my_filter_function(function, iterable):
+
     iterator = iter(iterable)    
     accumulated_value = next(iterator)
     for x in iterator:
